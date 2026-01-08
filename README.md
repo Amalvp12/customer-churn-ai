@@ -1,4 +1,5 @@
 📊 Customer Churn Prediction – AI ML API
+
 🔍 Project Overview
 
 Customer churn is a major challenge for subscription-based businesses.
@@ -24,6 +25,10 @@ The goal of this project is to predict customer churn in advance, allowing busin
 📁 Dataset
 
 Dataset: Telco Customer Churn Dataset
+Dataset Source:
+The dataset used in this project is the **Telco Customer Churn Dataset**, originally published by IBM and publicly available on Kaggle.  
+It is commonly used for customer churn analysis and machine learning practice.
+
 
 Target Column: Churn (Yes / No)
 
